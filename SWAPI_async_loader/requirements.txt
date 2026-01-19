@@ -1,0 +1,5 @@
+aiohttp
+#asyncpg -- для PostgresDB
+python-dotenv
+aiosqlite
+tqdm
